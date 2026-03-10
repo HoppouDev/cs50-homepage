@@ -1,0 +1,33 @@
+// Import all of Bootstrap's CSS
+@import "~bootstrap/scss/bootstrap";
+
+body {
+	overflow: hidden;
+}
+
+#root {
+	display: flexbox;
+	flex-direction: row;
+	width: 100vw;
+	height: 100vh;
+}
+
+#nav {
+	/*background-color: var(--bs-dark-bg-subtle) !important;*/
+	/*outline: solid 1px red;*/
+	box-shadow:
+		0 0 24px 0 rgba(0, 0, 0, 0.6),
+		0 0 6px 0 rgba(0, 0, 0, 0.3),
+		0 1px 0 0 rgba(0, 0, 0, 0.2);
+}
+
+#page {
+	display: block;
+	height: 100%;
+	/*background-color: blue !important;*/
+	overflow-y: auto;
+}
+
+.navbar-brand {
+	font-family: "Archivo Black", sans-serif;
+}
